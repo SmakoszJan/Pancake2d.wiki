@@ -1,9 +1,10 @@
 ####################
 Pancake2d for python
 ####################
-Assuming, that you have already cloned the repo and copied proper directory into your project, the only thing you have to do now, is to write the following line in the file, where you want to use the engine:
+Assuming, that you have already cloned the repo and copied proper directory into your project, the only thing you have to do now, is to write two following lines in the file, where you want to use the engine:
 ```python
 import pancake2d
+pancake2d.init()
 ```
 From now, you can either see the documentation for following modules:
 
