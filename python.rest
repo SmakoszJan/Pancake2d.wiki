@@ -10,9 +10,9 @@ pancake2d.init()
 | If you want to know more about the `pancake2d.init()` function, `click here <python-pancake2d.init()>`_.
 | From now, you can either see the documentation for following modules:
 
-* `window <python-pancake2d.window>`_
-* `useless <python-pancake2d.useless>`_
 * `graphics <python-pancake2d.graphics>`_
+* `useless <python-pancake2d.useless>`_
+* `window <python-pancake2d.window>`_
 
 | Or try out some tutorials:
 
