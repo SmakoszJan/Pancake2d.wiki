@@ -17,4 +17,13 @@ wnd = pancake2d.window.Window(width, height, caption)
 wnd.run()
 ```
 
-## Result
+### Result
+![image](https://user-images.githubusercontent.com/54172508/89707488-b97f9e80-d96e-11ea-9345-d457abb4079f.png)
+
+## Functions
+* [close()](python-pancake2d.window.Window.close())
+* [getHeight()](python-pancake2d.window.Window.getHeight())
+* [getWidth()](python-pancake2d.window.Window.getWidth())
+* [isFullscreen()](python-pancake2d.window.Window.isFullscreen())
+* [run()](python-pancake2d.window.Window.run())
+* [setFullscreen()](python-pancake2d.window.Window.setFullscreen())
